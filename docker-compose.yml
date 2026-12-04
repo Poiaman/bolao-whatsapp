@@ -1,0 +1,17 @@
+services:
+  bolao:
+    image: python:3.12-slim
+    container_name: bolao
+    restart: unless-stopped
+    command: ["python", "-u", "/app/app.py"]
+    env_file: .env
+    environment:
+      TZ: America/Sao_Paulo
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    ports:
+      - "3033:8000"
+    volumes:
+      - ./app.py:/app/app.py:ro
+      - ./config.json:/app/config.json:ro
+      - ./dados:/data

@@ -1,0 +1,18 @@
+{
+  "fuso_horas": -3,
+  "imagem": "bolao.jpg",
+  "legenda": "🍀💰 *BOLÃO DA MEGA DA VIRADA!* 💰🍀\n\nBora juntar a galera pra tentar ficar milionário na virada? 🎆\n\nVota na enquete aqui embaixo se você topa participar. Depois que fechar a lista a gente define quantos jogos e o valor da cota de cada um. 🎟️\n\n⏳ A lista fecha *domingo (06/12) às 20h*.",
+  "pergunta": "🍀 Bolão da Mega da Virada — quer participar?",
+  "opcao_sim": "✅ Tô dentro!",
+  "opcao_nao": "❌ Dessa vez não",
+  "titulo_lembrete": "⏰ *Bolão da Mega da Virada* 🍀",
+  "titulo_final": "🚨 *ÚLTIMA CHAMADA — BOLÃO DA MEGA DA VIRADA!* 🍀\n\nA lista fecha *hoje às 20h*.",
+  "chamada": "Ainda não votou? A enquete está *fixada no topo do grupo* 📌 — é só tocar em ✅ Tô dentro!",
+  "lembretes": [
+    "2026-12-03 12:00", "2026-12-03 18:00",
+    "2026-12-04 08:00", "2026-12-04 12:00", "2026-12-04 18:00",
+    "2026-12-05 08:00", "2026-12-05 12:00", "2026-12-05 18:00"
+  ],
+  "ultima_chamada": "2026-12-06 12:00",
+  "fechamento": "2026-12-06 20:00"
+}

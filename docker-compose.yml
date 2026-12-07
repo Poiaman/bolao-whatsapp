@@ -1,6 +1,7 @@
 services:
   bolao:
-    image: python:3.12-slim
+    build: .
+    image: bolao-whatsapp
     container_name: bolao
     restart: unless-stopped
     command: ["python", "-u", "/app/app.py"]

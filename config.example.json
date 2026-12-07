@@ -14,5 +14,16 @@
     "2026-12-05 08:00", "2026-12-05 12:00", "2026-12-05 18:00"
   ],
   "ultima_chamada": "2026-12-06 12:00",
-  "fechamento": "2026-12-06 20:00"
+  "fechamento": "2026-12-06 20:00",
+
+  "cobranca": {
+    "cota": 50,
+    "prazo": "15/12",
+    "primeira_cobranca": "2026-12-07 09:00",
+    "pagamentos_a_partir_de": "2026-12-03",
+    "texto_primeira": "Oi, {nome}! 👋 Aqui é o bot do bolão 🍀\n\nVocê está no *Bolão da Mega da Virada*! Sua cota é de *{valor}*.\n\n💸 *Pix:* {pix} ({recebedor})\n⏰ *Prazo:* até *{prazo}*\n\nDepois de pagar, me manda o *comprovante aqui mesmo* (foto ou PDF) que eu confirmo pra você. ✅",
+    "texto_lembrete": "Oi, {nome}! 😊 Passando pra lembrar do *Bolão da Mega da Virada* 🍀\n\nCota: *{valor}* — Pix *{pix}* ({recebedor}), até *{prazo}*.\n\nSe já pagou, é só me mandar o comprovante aqui (foto ou PDF). 😉",
+    "texto_confirmado": "✅ Comprovante recebido, {nome}! Sua cota de {valor} está confirmada. Boa sorte pra gente! 🍀🤑",
+    "texto_conferir": "📄 Recebi, {nome}! O {recebedor} vai dar uma conferida e qualquer coisa te chama. 😉"
+  }
 }
